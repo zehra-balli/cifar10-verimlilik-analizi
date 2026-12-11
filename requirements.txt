@@ -1,0 +1,12 @@
+# Kaggle GPU images already ship all of these (Internet can stay OFF; no pip install needed).
+# Elsewhere:
+#   pip install -r requirements.txt
+torch>=2.0
+torchvision>=0.15
+numpy
+psutil
+scikit-learn
+nvidia-ml-py      # provides "import pynvml" (GPU energy counter)
+pandas>=2.0
+matplotlib>=3.7   # analyze.py uses loc="outside upper center" legends
+tabulate          # pandas.DataFrame.to_markdown

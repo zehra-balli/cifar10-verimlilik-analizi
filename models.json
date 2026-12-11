@@ -1,0 +1,42 @@
+{
+  "mlp": {
+    "n_params": 3676682,
+    "macs_per_sample": 3675136,
+    "flops_per_sample": 7350272,
+    "train_flops_per_sample": 22050816,
+    "activation_elems_per_sample": 6154,
+    "max_layer_io_elems_per_sample": 6144,
+    "theory_train_vram_mb": 61.97776,
+    "theory_inf_vram_mb": 39.282728
+  },
+  "small_cnn": {
+    "n_params": 545290,
+    "macs_per_sample": 6128896,
+    "flops_per_sample": 12257792,
+    "train_flops_per_sample": 36773376,
+    "activation_elems_per_sample": 164106,
+    "max_layer_io_elems_per_sample": 65536,
+    "theory_train_vram_mb": 92.746912,
+    "theory_inf_vram_mb": 264.32516
+  },
+  "medium_cnn": {
+    "n_params": 1423114,
+    "macs_per_sample": 40569344,
+    "flops_per_sample": 81138688,
+    "train_flops_per_sample": 243416064,
+    "activation_elems_per_sample": 377354,
+    "max_layer_io_elems_per_sample": 131072,
+    "theory_train_vram_mb": 215.975072,
+    "theory_inf_vram_mb": 529.980456
+  },
+  "deep_cnn": {
+    "n_params": 5743434,
+    "macs_per_sample": 210441216,
+    "flops_per_sample": 420882432,
+    "train_flops_per_sample": 1262647296,
+    "activation_elems_per_sample": 771082,
+    "max_layer_io_elems_per_sample": 131072,
+    "theory_train_vram_mb": 486.688928,
+    "theory_inf_vram_mb": 547.261736
+  }
+}
