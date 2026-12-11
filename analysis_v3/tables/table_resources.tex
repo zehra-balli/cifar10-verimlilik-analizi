@@ -1,0 +1,17 @@
+% needs \usepackage{booktabs}
+\begin{table*}[t]
+\centering
+\caption{Memory, power and utilisation at 100\% data (mean $\pm$ std). Peak RSS is the whole process (CIFAR-10 arrays included); RSS increase is the peak above the value just before the phase. VRAM is model-only (measured); theory = 4P (weights, gradients, Adam $m$, $v$) + stored activations $\times$ batch for training, P + largest layer input/output $\times$ 1000 for inference (float32, cuDNN workspace and allocator overhead not included).}
+\label{tab:resources}
+\footnotesize
+\begin{tabular}{llrrrrrrrr}
+\toprule
+Model & Peak RSS (MB) & RSS increase train (MB) & RSS increase inf. (MB) & Avg. power train (W) & Avg. power inf. (W) & GPU util. train (\%) & GPU util. inf. (\%) & VRAM train meas./theory (MB) & VRAM inf. meas./theory (MB) \\
+\midrule
+MLP & 2405 $\pm$ 1 & 0 $\pm$ 0 & 0 $\pm$ 0 & 66 $\pm$ 0 & 67 $\pm$ 2 & 98 & 98 & 74 / 62 & 24 / 39 \\
+Small CNN & 2405 $\pm$ 0 & 0 $\pm$ 0 & 0 $\pm$ 0 & 66 $\pm$ 0 & 67 $\pm$ 1 & 99 & 98 & 160 / 93 & 325 / 264 \\
+Medium CNN & 2405 $\pm$ 0 & 0 $\pm$ 0 & 0 $\pm$ 0 & 66 $\pm$ 0 & 66 $\pm$ 1 & 100 & 98 & 209 / 216 & 650 / 530 \\
+Deep CNN & 2405 $\pm$ 0 & 0 $\pm$ 0 & 0 $\pm$ 0 & 65 $\pm$ 0 & 67 $\pm$ 0 & 100 & 100 & 496 / 487 & 1681 / 547 \\
+\bottomrule
+\end{tabular}
+\end{table*}

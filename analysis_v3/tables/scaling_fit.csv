@@ -1,0 +1,17 @@
+model,metric,intercept,slope_per_sample,r2_linear,loglog_exponent
+mlp,train_time_s,0.00841541,0.000152232,0.999836,0.988621
+mlp,train_energy_j,2.41299,0.00999163,0.99978,0.983306
+mlp,train_vram_model_mb,73.5182,9.50697e-06,0.994521,0.00239381
+mlp,inf_time_s,0.0337097,2.74521e-08,0.0710306,0.0217766
+small_cnn,train_time_s,-0.0705752,0.000492635,0.999773,1.01798
+small_cnn,train_energy_j,-2.98034,0.0323306,0.999793,1.01463
+small_cnn,train_vram_model_mb,159.113,9.50697e-06,0.994521,0.00110816
+small_cnn,inf_time_s,0.136038,1.30811e-07,0.0842771,0.0270008
+medium_cnn,train_time_s,-0.215067,0.00112204,0.999823,1.02339
+medium_cnn,train_energy_j,-12.5515,0.0735431,0.99985,1.01939
+medium_cnn,train_vram_model_mb,208.558,1.19873e-06,0.0286066,6.2239e-05
+medium_cnn,inf_time_s,0.389053,2.55987e-07,0.0463119,0.0205805
+deep_cnn,train_time_s,-0.264879,0.00442964,0.99983,1.01512
+deep_cnn,train_energy_j,-15.6605,0.289714,0.999869,1.013
+deep_cnn,train_vram_model_mb,495.801,4.42727e-06,0.437502,0.000162538
+deep_cnn,inf_time_s,1.55014,7.97901e-07,0.0832062,0.0128024

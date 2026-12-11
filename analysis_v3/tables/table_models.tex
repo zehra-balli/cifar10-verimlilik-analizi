@@ -1,0 +1,17 @@
+% needs \usepackage{booktabs}
+\begin{table*}[t]
+\centering
+\caption{Model complexity and cost at 100\% training data (forward FLOPs per image; training $\approx 3\times$).}
+\label{tab:models}
+\footnotesize
+\begin{tabular}{llrrrrrr}
+\toprule
+Model & Params (M) & GFLOPs/img & Train time (s) & $\mu$s / img$\cdot$epoch & mJ / img$\cdot$epoch & Inf. ms & Macro F1 \\
+\midrule
+MLP & 3.68 & 0.0074 & 7.6 $\pm$ 0.0 & 15.2 & 1.00 & 34.8 & 0.528 $\pm$ 0.004 \\
+Small CNN & 0.55 & 0.0123 & 24.5 $\pm$ 0.1 & 49.1 & 3.22 & 141.1 & 0.729 $\pm$ 0.008 \\
+Medium CNN & 1.42 & 0.0811 & 55.8 $\pm$ 0.1 & 111.7 & 7.33 & 398.8 & 0.795 $\pm$ 0.007 \\
+Deep CNN & 5.74 & 0.4209 & 221.0 $\pm$ 1.1 & 442.0 & 28.92 & 1583.1 & 0.842 $\pm$ 0.004 \\
+\bottomrule
+\end{tabular}
+\end{table*}

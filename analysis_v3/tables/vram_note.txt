@@ -1,0 +1,2 @@
+FLOPs source: dl_benchmark.count_macs (forward hooks). FLOPs = 2 x MACs (Conv2d + Linear only).
+Model-only VRAM measured directly (v2/v3 script): peak - baseline - data on GPU.
