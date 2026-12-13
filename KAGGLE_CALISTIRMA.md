@@ -55,4 +55,3 @@ Hücre 5 – indir: sağ paneldeki **Output** (`/kaggle/working`) altında `sonu
 - Koşum yarıda kesilirse Hücre 3'ü tekrar çalıştır. Biten konfigürasyonlar atlanır.
 - Tarayıcıyı kapatınca oturum kapanabilir. Uzun koşum için **Save Version → Save & Run All (Commit)**
   kullanabilirsin. Çıktılar o sürümün Output sekmesinde olur.
-- Teslimde `results_v3.csv`, `environment.json` ve `models.json` dosyalarını da koda ekle.
